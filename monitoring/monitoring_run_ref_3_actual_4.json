@@ -1,0 +1,10 @@
+{
+    "monitoring_dir": "/content/drive/MyDrive/MLOps/Tarea 03/DataSet/monitoring",
+    "drift_summary_path": "/content/drive/MyDrive/MLOps/Tarea 03/DataSet/monitoring/drift/drift_summary_ref_3_actual_4.csv",
+    "shap_variation_path": "/content/drive/MyDrive/MLOps/Tarea 03/DataSet/monitoring/shap/shap_monthly_variation_ref_3_actual_4.csv",
+    "dashboard_path": "/content/drive/MyDrive/MLOps/Tarea 03/DataSet/monitoring/dashboard/monitoring_ref_3_actual_4.html",
+    "model_folder": "/content/drive/MyDrive/MLOps/Tarea 03/DataSet/models/2026-06-27_01-11-08",
+    "ref_partition": 3,
+    "actual_partition": 4,
+    "n_workers": 2
+}
